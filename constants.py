@@ -1,0 +1,9 @@
+BACKGROUND_COLOR = "#B1DDC6"
+TITLE_FONT = ('Arial', 40, "italic")
+WORD_FONT = ('Arial', 60, "bold")
+FRONT_IMAGE = './images/card_front.png'
+BACK_IMAGE = './images/card_back.png'
+RIGHT_IMAGE = './images/right.png'
+WRONG_IMAGE = './images/wrong.png'
+CSV_DATA_FILE = './data/french_words.csv'
+WORDS_TO_LEARN_CSV_FILE = './data/words_to_be_learnt.csv'
